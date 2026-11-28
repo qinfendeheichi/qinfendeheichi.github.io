@@ -37,6 +37,8 @@ hugoblox:
 links:
   - type: pdf
     url: "ISSTA26.pdf"
+  - type: slides
+    url: "ISSTA26FINAL.pptx"
 
 # Featured image (bundle-relative).
 image:
