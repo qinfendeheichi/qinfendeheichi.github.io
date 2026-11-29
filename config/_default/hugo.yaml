@@ -6,7 +6,7 @@
 # Website name
 title: Hang Du, Ph.D. Candidate in Software Engineering, Univerity of California, Irvine
 # Website URL
-baseURL: 'superhangdu.com'
+baseURL: 'https://superhangdu.com/'
 
 ############################
 ## LANGUAGE

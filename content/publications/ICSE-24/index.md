@@ -46,7 +46,7 @@ featured: true
 # Standard identifiers for auto-linking
 hugoblox:
   ids:
-    doi: https://doi.org/10.1145/3597503.3639179
+    doi: 10.1145/3597503.3639179
 
 # Custom links
 links:
