@@ -6,8 +6,8 @@
   "description": "Academic CV starter template for Hugo Blox with Tailwind CSS v4",
   "scripts": {
     "dev": "hugo server --disableFastRender",
-    "build": "hugo --minify && pagefind --site public --glob \"**/index.html\"",
-    "build:search": "pagefind --site public --glob \"**/index.html\""
+    "build": "hugo --minify && pagefind --site public --output-subdir pagefind/v1 --glob \"**/index.html\"",
+    "build:search": "pagefind --site public --output-subdir pagefind/v1 --glob \"**/index.html\""
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.1.12",
